@@ -1,0 +1,215 @@
+/* google font  */
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+/* يمنع التمرير الأفقي */
+body, html {
+  overflow-x: hidden;
+}
+/* يعالج مشكلة الـrow اللي بتعمل margin سلبي */
+.row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+body {
+  background-color: #f2dba9;
+  direction: rtl;
+  font-family: "Cairo", sans-serif;
+}
+nav{
+  height: 85px;
+}
+
+nav span img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 25%;
+}
+
+
+
+nav .links {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav .links > a {
+  font-weight: bolder;
+  font-size: 22px;
+  text-decoration: none;
+  color: #926437;
+}
+nav .links > a:hover {
+color: #5b3a11;
+transition: 0.5;
+text-shadow: 1px 2px 2px #926437;
+
+}
+nav .bars > img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+/* تنسيق الأوف كانفاس */
+.offcanvas {
+  background-color: #f2dba9;
+  color: #3b2f2f;
+  font-family: "Cairo", sans-serif;
+}
+
+/* الهيدر */
+.offcanvas-header {
+  border-bottom: 1px solid blue;
+  justify-content: space-between;
+}
+
+/* العنوان */
+.offcanvas-title {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* زر الإغلاق في أقصى الطرف */
+.offcanvas-header .btn-close {
+  margin-left: auto;
+}
+
+/* اللينكات */
+.offcanvas-body a {
+  display: block;
+  padding: 8px 0;
+  color: #6c757d;
+  /* text-muted */
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.offcanvas-header {
+  justify-content: space-between !important;
+}
+
+[dir="rtl"] .offcanvas-header .btn-close {
+  margin-right: 280px;
+}
+
+svg {
+  color: #926437;
+}
+
+h1 {
+  width: 100%;
+  color: #5b3a11;
+  font-weight: bold;
+  font-size: 60px;
+  font-family: "El Messiri", sans-serif;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+
+
+main {
+  background-image: url(../imgs/The\ Great\ Pyramid\ Of\ Giza\ All\ Travel\ Info\ World\ For.jpg);
+  width: 100%;
+  height: 70vh;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  border-radius: 5px;
+  background-color: #6c757d;
+}
+
+
+
+.intro {
+  width: 90%;
+  margin-right: 20px;
+  margin-top: 10px;
+  line-height: 2;
+}
+.intro p {
+  font-size: 22px;
+}
+
+h2 {
+  margin-top: 10px;
+  margin-right: 20px;
+  font-family: "El Messiri", sans-serif;
+}
+@media (max-width: 992px) {
+  h1 {
+    margin: 0 auto;
+    margin-bottom: 15px;
+    color: #5b3a11;
+    font-weight: bold;
+    font-size: 40px;
+    font-family: "El Messiri", sans-serif;
+    text-align: center;
+  }
+  main {
+    height: 40vh;
+  }
+
+  .intro {
+    width: 100%;
+    margin-right: 10px;
+    margin-top: 10px;
+  }
+  .intro p {
+    font-size: 18px;
+    width: 90%;
+    margin-right: 10px;
+  }
+
+  h2 {
+    margin-top: 20px;
+    margin-right: 20px;
+    font-size: 30px;
+    font-weight: bolder;
+
+  }
+}
+
+.video-section {
+  text-align: center;
+  margin: 40px 0;
+  width: 65%;
+  height: 70vh;
+  gap: 20px;
+
+}
+
+.video-section h2 {
+  color: #7b5e2a;
+  margin-bottom: 15px;
+  font-family: 'Cairo', sans-serif;
+}
+
+video {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.Pharaonic_times >h2{
+  color: #5b3a11;
+  font-weight: bold;
+  font-size: 35px;
+  font-family: "El Messiri", sans-serif;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+  object-fit: cover; /* عشان الصورة تملى الكارد من غير تشويه */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+
+
